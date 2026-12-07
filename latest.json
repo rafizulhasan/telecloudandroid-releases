@@ -1,0 +1,12 @@
+{
+  "versionName": "2.4.1",
+  "versionCode": 8,
+  "tag": "v2.4.1",
+  "releaseName": "TeleCloud v2.4.1",
+  "changelog": "In-app auto-update check & APK installer, multi-connection upload/download boost (1x/4x/6x/8x), mobile data Wi-Fi auto-pause, multi-account switcher & encrypted key backup.",
+  "apkUrl": "https://github.com/rafizulhasan/telecloudandroid-releases/releases/download/v2.4.1/TeleCloud-v2.4.1-release.apk",
+  "assetName": "TeleCloud-v2.4.1-release.apk",
+  "sizeBytes": 10301785,
+  "sha256": "5598edcf2f6209388225515f70c6ddae00dcb3f457f61ee3d9f5561ccfe5b2aa",
+  "publishedAt": "2026-12-07T06:37:52Z"
+}
