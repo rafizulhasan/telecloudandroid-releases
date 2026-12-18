@@ -1,12 +1,12 @@
 {
-  "versionName": "2.5.0",
-  "versionCode": 9,
-  "tag": "v2.5.0",
-  "releaseName": "TeleCloud v2.5.0",
-  "changelog": "Automated APK build for v2.5.0 (build 9)",
-  "apkUrl": "https://github.com/rafizulhasan/telecloudandroid-releases/releases/download/v2.5.0/TeleCloud-v2.5.0-release.apk",
-  "assetName": "TeleCloud-v2.5.0-release.apk",
-  "sizeBytes": 10654080,
-  "sha256": "87e30f0851df64bef9fee413ffbdfb5ab3087b76d93fc38611518e203853d55e",
-  "publishedAt": "2026-12-08T17:32:47Z"
+  "versionName": "2.5.1",
+  "versionCode": 10,
+  "tag": "v2.5.1",
+  "releaseName": "TeleCloud v2.5.1",
+  "changelog": "Automated APK build for v2.5.1 (build 10)",
+  "apkUrl": "https://github.com/rafizulhasan/telecloudandroid-releases/releases/download/v2.5.1/TeleCloud-v2.5.1-release.apk",
+  "assetName": "TeleCloud-v2.5.1-release.apk",
+  "sizeBytes": 10654896,
+  "sha256": "a13eba8b02bab077eba9419138f221ecb7362ccfdcd5088c0346683315c1e855",
+  "publishedAt": "2026-12-18T12:49:49Z"
 }
